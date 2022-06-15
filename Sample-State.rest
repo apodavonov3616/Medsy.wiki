@@ -16,6 +16,7 @@
     medication: {
         1: {
            id: 1, 
+           name: 2,
            company_id: 2,
         }
     }
