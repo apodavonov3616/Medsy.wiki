@@ -1,6 +1,6 @@
 # MVP List
 
-Medsy, an Etsy clone, is a medical marketplace where pharmaceutical manufacturers can independently sell OTC (Over the Counter) medications online to the general public without the use of private or public insurances.
+Medsy, an Etsy clone ([visit etsy](https://www.etsy.com/)), is a medical marketplace where pharmaceutical manufacturers can independently sell OTC (Over the Counter) medications online to the general public without the use of private or public insurances.
 
 ## 1. Hosting on Heroku (0.5 days) 
 
