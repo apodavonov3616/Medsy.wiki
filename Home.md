@@ -1,4 +1,5 @@
 Welcome to Medsy Wiki!
+* [Visit Etsy!](https://etsy.com)
 
 # Medsy Proposal
 
