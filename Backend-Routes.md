@@ -4,9 +4,12 @@
 * `GET /api/users/:id` -returns the current user
 * `POST /api/users` - signs up
 
-## `Companies`
-* `GET /api/companies` - returns all companies
-* `POST /api/companies` - adds a company
+## `Products`
+* `GET /api/reviews` - returns all reviews for product (can filtered by search)
+* `GET /api/reviews/:id` - returns a review
+* `POST /api/reviews` - creates a new review
+* `PATCH /api/reviews/:id` - edit existing review
+* `DELETE /api/reviews/:id` - remove a review
 
 ## `Session`
 * `POST /api/session` - log in
