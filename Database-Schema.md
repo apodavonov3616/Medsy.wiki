@@ -17,26 +17,6 @@ updated_at | datetime | not null
 * index on `session_token, unique: true`
 * `has_many reviews`
 * `has_one carts`
-
-
-## Pharmaceutical Companies
-
-column name | data type | details
--- | -- | --
-id | integer | not null, primary key
-company_name| string | not null, indexed, unique
-email | string | not null, indexed, unique
-password_digest | string | not null
-license_number | integer | not null
-session_token | string | not null, indexed, unique
-created_at | datetime | not null
-updated_at | datetime | not null
-
-* index on `company_name, unique: true`
-* index on `email, unique: true`
-* index on `license_number, unique: true`
-* index on `session_token, unique: true`
-* `has_many reviews`
 * `has_many medications`
 
 ## Medications
@@ -52,7 +32,7 @@ pharmaceutical_company_id | integer | not null, indexed, foreign key
 created_at | datetime | not null
 updated_at | datetime | not null
 
-`belongs_to pharmaceutical_companies`
+`belongs_to users`
 * index on `name, unique: true`
 * index on `category`
 * index on `price`
