@@ -4,7 +4,7 @@
 * `GET /api/users/:id` -returns the current user
 * `POST /api/users` - signs up
 
-## `Products`
+## `Reviews`
 * `GET /api/reviews` - returns all reviews for product (can filtered by search)
 * `GET /api/reviews/:id` - returns a review
 * `POST /api/reviews` - creates a new review
