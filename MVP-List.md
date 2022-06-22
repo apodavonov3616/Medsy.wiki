@@ -6,7 +6,6 @@ Medsy, an Etsy clone ([visit etsy](https://www.etsy.com/)), is a medical marketp
 
 ## 2. New account creation, login, and guest/demo login (2 days)
 * Users can sign up, sign in, and log out using email and password
-* Pharmaceutical companies can sign up, sign in, and log out
 * Users will be returned to login page with error messages if username/password is incorrect 
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in (creating adding to card, purchasing, favoriting, rating, and commenting a product)
