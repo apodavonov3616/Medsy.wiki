@@ -28,7 +28,7 @@ name | string | not null, indexed
 description | text | not null
 category | text | not null
 price | float | not null
-pharmaceutical_company_id | integer | not null, indexed, foreign key
+seller_id | integer | not null, indexed, foreign key
 created_at | datetime | not null
 updated_at | datetime | not null
 
