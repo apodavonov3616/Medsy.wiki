@@ -5,13 +5,13 @@ Medsy, an Etsy clone ([visit etsy](https://www.etsy.com/)), is a medical marketp
 ## 1. Hosting on Heroku (0.5 days) 
 
 ## 2. New account creation, login, and guest/demo login (2 days)
-* Users can sign up, sign in, and log out using email and password
+* Users can sign up, sign in, and log out using username and password
 * Users will be returned to login page with error messages if username/password is incorrect 
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in (creating adding to card, purchasing, favoriting, rating, and commenting a product)
 
 ## 3. Medication Listing (3 days)
-* Pharmaceutical companies can post medication for users to purchase
+* Users can post medication for other users to purchase
 * Users can browse by categories
 * Users can look at all medications on Medsy
 
@@ -21,7 +21,7 @@ Medsy, an Etsy clone ([visit etsy](https://www.etsy.com/)), is a medical marketp
 
 ## 5. Search (1 day)
 * Users can search medications by keywords in the search bar
-* The results direct to links leading to the medications
+* The results show pictures which are links leading to the medications
 
 ## 6. Cart (2 days)
 * Users will be able to add medications to their cart
