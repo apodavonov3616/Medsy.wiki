@@ -13,7 +13,7 @@ Medsy, an Etsy clone ([visit etsy](https://www.etsy.com/)), is a medical marketp
 ## 3. Medication Listing (3 days)
 * Pharmaceutical companies can post medication for users to purchase
 * Users can browse by categories
-* Users and companies can look at all medications on Medsy
+* Users can look at all medications on Medsy
 
 ## 4. Comments/Reviews (2 days)
 * Users can rate, comment, and favorite medications
