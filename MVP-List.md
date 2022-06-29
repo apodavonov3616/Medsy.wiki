@@ -21,7 +21,7 @@ Medsy, an Etsy clone ([visit etsy](https://www.etsy.com/)), is a medical marketp
 
 ## 5. Search (1 day)
 * Users can search medications by keywords in the search bar
-* Clicking on a pharmaceutical company will display medications made by that brand
+* The results direct to links leading to the medications
 
 ## 6. Cart (2 days)
 * Users will be able to add medications to their cart
